@@ -1,0 +1,214 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    border-radius: 20px;
+    border-color: black;
+}
+.header{
+    width: 100%;
+    height: 20%;
+    border-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    position: absolute;
+    left: 5px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.main{
+    height: 80%;
+    width: 30%;
+    position: relative;
+}
+h1{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+span{
+    position: absolute;
+    top: 150px;
+    left: 20px;
+    font-weight: 1000;
+    font-family:Arial, Helvetica, sans-serif;
+}
+p{
+    position: absolute;
+    top: 190px;
+    left:20px;
+    font-family:Arial, Helvetica, sans-serif
+}
+h6{
+    position: absolute;
+    top: 300px;
+    left: 20px;
+    font-family:Arial, Helvetica, sans-serif
+} */
+ /* Reset basic page margins and set global typography font styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background image overlay container with full-viewport height layout */
+.hero-container {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e1b4b 0%, #311042 100%);
+    color: #ffffff;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Flexbox utility rules to build a fully aligned top navigation menu bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #a855f7;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #a855f7;
+}
+
+.nav-btn {
+    padding: 10px 22px;
+    background: transparent;
+    border: 2px solid #a855f7;
+    color: #ffffff;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background: #a855f7;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+}
+
+/* Core positioning rules for centering text vertically and horizontally */
+.hero-content {
+    max-width: 800px;
+    margin: 12% auto 0 auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #ffffff, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: #cbd5e1;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background: #a855f7;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(168, 85, 247, 0.3);
+}
+
+/* ==========================================================================
+   CSS ANIMATIONS ENGINE
+   ========================================================================== */
+
+/* Main configuration rules setting execution tracking properties */
+.anim-fade-up {
+    animation-name: fadeUpIn;
+    animation-duration: 1s;
+    animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+    animation-fill-mode: forwards;
+}
+
+/* Delay modifiers staging visual sequencing layers for cleaner entry steps */
+.anim-fade-up-delayed {
+    animation-name: fadeUpIn;
+    animation-duration: 1s;
+    animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+    animation-fill-mode: forwards;
+    animation-delay: 0.3s;
+    opacity: 0; /* Keeps item completely hidden until timing sequence initiates */
+}
+
+.anim-fade-up-last {
+    animation-name: fadeUpIn;
+    animation-duration: 1s;
+    animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+    animation-fill-mode: forwards;
+    animation-delay: 0.6s;
+    opacity: 0;
+}
+
+/* Keyframe matrix shifting starting coordinate layers directly up to 0 */
+@keyframes fadeUpIn {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
